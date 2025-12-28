@@ -1,0 +1,46 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Memory
+memory/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation (internal)
+FIXES_COMPLETE.md
+PRODUCTION_COMPLETE.md
+SETUP_COMPLETE.md
+QUICK_REFERENCE.md
