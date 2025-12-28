@@ -1,0 +1,36 @@
+{
+  "user_id": "user_001",
+  "name": "Demo User",
+  "age": 28,
+  "gender": "other",
+  "weight": 70,
+  "goals": [
+    "build_strength",
+    "improve_sleep",
+    "reduce_stress"
+  ],
+  "constraints": {
+    "dietary_restrictions": [],
+    "time_availability": 45,
+    "equipment": [
+      "dumbbells",
+      "yoga_mat",
+      "resistance_bands"
+    ],
+    "budget": "moderate"
+  },
+  "preferences": {
+    "workout_time": "morning",
+    "workout_types": [
+      "strength",
+      "yoga"
+    ],
+    "meal_complexity": "simple"
+  },
+  "schedule": {
+    "wake_time": "07:00",
+    "work_start": "09:00",
+    "work_end": "18:00",
+    "bedtime_target": "23:00"
+  }
+}
